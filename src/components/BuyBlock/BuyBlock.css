@@ -1,0 +1,67 @@
+.buy-block {
+    width: 1089px;
+    height: 165px;
+    margin: 50px auto; /* центрируем блок по горизонтали */
+    background: linear-gradient(180deg, #FFFFFF 0%, #FFDDE3 100%);
+    border-radius: 50px;
+    padding: 30px 80px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* элементы слева направо */
+    gap: 50px; /* расстояние между текстом и логотипами */
+    box-sizing: border-box;
+    overflow-x: hidden; /* горизонтальный скролл нет */
+    overflow-y: visible; /* вертикально линия видна */
+    z-index: 0;
+}
+
+.buy-block h2 {
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 30px;
+    line-height: 40px;
+    margin: 0;
+    color: #2C2A25;
+    white-space: nowrap; /* чтобы текст не переносился */
+}
+
+.buy-block__logos {
+    display: flex;
+    align-items: center;
+    gap: 50px; /* расстояние между логотипами */
+}
+
+.buy-block__logos img {
+    height: 100px; /* подогнать под высоту блока */
+    width: auto;
+    object-fit: contain;
+}
+/* Контейнер для логотипов */
+.buy-block__logos {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+/* Первое изображение */
+.buy-block__logos img:nth-child(1) {
+    width: 128px;
+    height: 105px;
+    object-fit: contain;
+}
+
+/* Второе изображение */
+.buy-block__logos img:nth-child(2) {
+    width: 139px;
+    height: 61px;
+    border-radius: 15px;
+    object-fit: contain;
+}
+
+/* Третье изображение */
+.buy-block__logos img:nth-child(3) {
+    width: 223px;
+    height: 61px;
+    object-fit: contain;
+}

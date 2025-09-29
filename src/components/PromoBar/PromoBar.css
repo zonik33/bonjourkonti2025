@@ -1,0 +1,191 @@
+.promo-bar {
+    z-index: 1;
+    height: 262px;
+    padding: 20px;
+    color: #fff;
+    margin-bottom: 3.8vw;
+
+    /* фон: цвет с прозрачностью + картинка */
+    background: linear-gradient(rgba(232,33,98,0.6), rgba(232,33,98,0.2)),
+    url('../../../public/img/bg-bar.png');
+    background-size: cover;
+    background-position: center;
+    background-position: 66% 51%;
+    background-repeat: no-repeat;
+}
+
+
+.promo-bar__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+
+}
+
+.promo-bar__image {
+    height: 80px;
+}
+
+.promo-bar__text {
+    flex: 1 1;
+    font-size: 18px;
+    text-align: center;
+    margin: 1.35vw 0vw 0vw 5.6vw;
+}
+
+.promo-bar__button {
+    margin: 1vw -4.2vw 0vw 0vw;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 340px;
+    height: 88px;
+    padding: 24px 64px;
+    border-radius: 60px;
+    background-color: #E42261;
+    color: #ffffff;
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 36px;
+    line-height: 40px;
+    letter-spacing: 0;
+    cursor: pointer;
+    gap: 10px;
+
+    /* Более заметная верхняя градиентная рамка */
+    box-shadow: inset 0 8px 8px -4px rgba(255, 255, 255, 1);
+    border: none;
+    transition: all 0.3s ease;
+    z-index: 10;
+}
+
+.promo-bar__button:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+.promo-bar__images {
+    position: relative; /* родитель для абсолютного позиционирования */
+    width: 100px;       /* можно подогнать под нужный размер */
+    height: 80px;
+}
+
+.promo-bar__man,
+.promo-bar__ellipce {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 80px;       /* можно регулировать размер */
+    height: 80px;
+    object-fit: cover;
+}
+
+.promo-bar__ellipce {
+    width: 16%;
+    height: auto;
+    margin: 93vw 0vw 0vw 14.4vw;
+    z-index: 1;
+}
+.promo-bar__star {
+    position: absolute;
+    width: 7%;
+    height: auto;
+    margin: -5.3vw 0vw 0vw 6.4vw;
+    z-index: 1;
+    animation: starBlink 7s infinite
+    ease-in-out;
+}
+.promo-bar__gifts {
+    position: absolute;
+    width: 31%;
+    height: auto;
+    margin: 1.45vw 0vw 0vw 42.7vw;
+    z-index: 1;
+}
+@keyframes starBlink {
+    0%, 50%, 100% { opacity: 1; }
+    25%, 75% { opacity: 0; }
+}
+.promo-bar__man {
+    width: 31%;
+    height: auto;
+    margin: 92.55vw 0vw 0vw 13.7vw;
+    z-index: 2;
+}
+.promo-bar__title {
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 30px;
+    line-height: 32px;
+    letter-spacing: 0;
+}
+
+.promo-bar__tg-link {
+    display: inline-flex
+;
+    align-items: center;
+    justify-content: center;
+    width: 420px;
+    height: 40px;
+    padding: 0px 0px 0px 0px;
+    border-radius: 30px;
+    background: #ffffff;
+    color: #E82162;
+    text-decoration: none;
+    gap: 8px;
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 30px;
+    line-height: 32px;
+    letter-spacing: 0;
+    margin: 0.6vw 0vw 0vw -2.2vw;
+}
+.promo-bar__tg-link span {
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 30px;
+    line-height: 32px;
+    letter-spacing: 0;
+}
+
+.promo-bar__tg-link:hover {
+    opacity: 0.8;
+}
+
+.promo-bar__tg-icon {
+    width: 24px; /* подгоняешь под нужный размер */
+    height: 24px;
+}
+
+.promo-bar__subtitle {
+    text-align: left;
+    width: 27vw;
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 30px;
+    letter-spacing: 0;
+    line-height: 32px;
+    display: block;
+    margin: 0.4vw 0vw 0vw 9.1vw;
+}
+
+.promo-bar__dates {
+    margin: 0.6vw 0vw 0vw -0.3vw;
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0;
+    display: block;
+}
+
+

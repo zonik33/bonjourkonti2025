@@ -1,0 +1,323 @@
+.footer {
+    position: relative;
+    width: 100%;
+    color: #fff;
+    font-size: 14px;
+    position: relative;  /* базовый блок для абсолютного позиционирования */
+    overflow: visible;   /* чтобы картинка могла выходить за пределы футера */
+    height: auto; /* или height: 300px; */
+    min-height: 600px; /* если нужен минимум */
+
+
+}
+
+.footer__background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0; /* фоны позади */
+}
+.footer__logo-hearth {
+    position: absolute;
+    width: 821px;
+    height: 291px;
+    z-index: 999;     /* всегда поверх остальных элементов */
+    margin: -10vw 0vw 0vw 0vw;
+
+
+}
+
+.footer__bg-lower,
+.footer__bg-upper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* растягиваем на весь блок, сохраняя пропорции */
+}
+.footer__bg-lower {
+    position: absolute;
+    top: -2px; /* смещаем вверх на 50px, можно подбирать */
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.footer__bg-upper {
+
+}
+
+.footer__container {
+    position: relative; /* поверх фоновых картинок */
+    z-index: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+    gap: 20px;
+}
+
+/* Колонки */
+.footer__col {
+    flex: 1 1 300px;
+    color: #2E2925;
+    margin: 5vw 0vw 0vw -3vw;
+}
+.footer__col--center {
+    text-align: center;
+}
+.footer__col--right {
+    margin: 2vw -3vw 0vw 1vw;
+    text-align: right;
+}
+
+/* Ссылки и текст */
+.footer__email,
+.footer__links a {
+    color: #e5007e;
+    text-decoration: none;
+}
+
+
+.footer__email:hover,
+.footer__links a:hover {
+    text-decoration: underline;
+}
+
+
+.footer__links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer__links li {
+    margin-bottom: 5px;
+}
+
+.footer__links a {
+    color: #e5007e;
+    text-decoration: underline;
+    font-size: 13px;
+}
+
+.footer__links a:hover {
+    text-decoration: none;
+}
+
+.footer__company {
+    margin-bottom: 0vw;
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 18px;
+    line-height: 17px;
+    /* leading-trim / letter-spacing из Figma не нужны,
+       по умолчанию браузер делает normal */
+    letter-spacing: 0; /* если хочешь явно */
+    vertical-align: middle; /* работает внутри inline/inline-block */
+    display: inline-block; /* чтобы vertical-align сработал */
+}
+
+
+.footer__info {
+    margin-bottom: 2vw;
+    width: 19vw;
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 400;           /* Regular */
+    font-style: normal;         /* Regular = normal */
+    font-size: 14px;
+    line-height: 17px;
+    letter-spacing: 0;          /* можно не писать, по умолчанию 0 */
+    vertical-align: middle;     /* если нужен эффект выравнивания по линии */
+    display: inline-block;      /* чтобы vertical-align работал */
+}
+
+/* Подпись "E-mail:" */
+.footer__email-label {
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 18px;       /* из предыдущего */
+    line-height: 17px;
+    letter-spacing: 0;
+    margin: 0;
+}
+
+/* Сама почта */
+.footer__email-link {
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 21px;       /* как в фигме */
+    line-height: 40px;
+    letter-spacing: 0;
+    text-align: center;
+    vertical-align: middle;
+    text-decoration: none; /* если не нужна подчёркнутая ссылка */
+    display: inline-block; /* чтобы vertical-align работал */
+    color: #e5007e;        /* или нужный цвет */
+}
+
+.footer__email-link:hover {
+    text-decoration: underline;
+}
+
+
+.footer__social {
+    display: flex;
+    align-items: center;    /* вертикально выровнять по центру */
+    justify-content: flex-end; /* чтобы всё шло к правому краю */
+    gap: 10px; /* расстояние между текстом и иконкой */
+}
+
+/* Подпись */
+.footer__social-label {
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 21px;
+    line-height: 17px;
+    letter-spacing: 0;
+    vertical-align: middle;
+    color: #2E2925; /* или нужный */
+}
+
+/* Иконка */
+.footer__social-icon {
+    width: 69px;
+    height: 69px;
+    display: block;
+}
+
+
+.footer__promo-text {
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 400;
+    font-style: normal; /* Regular = normal */
+    font-size: 14px;
+    line-height: 17px;
+    letter-spacing: 0;
+    text-align: right;        /* как в макете */
+    vertical-align: middle;
+    width: 513px;             /* если реально фикс ширина нужна */
+    max-width: 100%;          /* чтобы не ломалось на мобилках */
+    margin: 20px 0;           /* отступы */
+    color: #2E2925;           /* или нужный */
+}
+.footer__links li a {
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 21px;
+    line-height: 24px;
+    letter-spacing: 0;
+    text-align: right;
+    vertical-align: middle;
+
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-offset: 0;
+    text-decoration-thickness: 0;
+    text-decoration-skip-ink: auto;
+
+    display: block;         /* чтобы ширина работала */
+    width: 511px;           /* как в макете */
+    color: #e5007e;         /* или нужный */
+}
+/* первая ссылка */
+.footer__links li:first-child a {
+    margin-bottom: 1vw;
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 21px;
+    line-height: 24px;
+    text-align: right;
+    vertical-align: middle;
+
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-offset: 0;
+    text-decoration-thickness: 0;
+    text-decoration-skip-ink: auto;
+
+    display: block;
+    width: 511px;
+    color: #e5007e; /* или нужный */
+}
+
+/* остальные ссылки */
+.footer__links li:not(:first-child) a {
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 14px;
+    line-height: 17px;
+    text-align: right;
+    vertical-align: middle;
+
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-offset: 0;
+    text-decoration-thickness: 0;
+    text-decoration-skip-ink: auto;
+
+    display: block;
+    width: 511px;
+    color: #2E2925;
+}
+
+.footer__email-contact {
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 21px;
+    line-height: 40px;
+    letter-spacing: 0;
+    text-align: center;
+    vertical-align: middle;
+
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-offset: 0;
+    text-decoration-thickness: 0;
+    text-decoration-skip-ink: auto;
+
+    color: #e5007e; /* или нужный цвет */
+    display: inline-block; /* чтобы text-align и line-height корректно работали */
+}
+.footer__logo {
+    width: 209px;
+    height: 172px;
+    object-fit: contain; /* чтобы изображение не растягивалось и сохраняло пропорции */
+    display: block;      /* важно для центрирования через margin auto */
+    margin: 0 auto;      /* центрируем по горизонтали */
+}
+
+
+
+
+
+/* Адаптив */
+@media (max-width: 768px) {
+    .footer__container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+
+
+
+
+
+
+

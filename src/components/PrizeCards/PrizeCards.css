@@ -1,0 +1,243 @@
+.prizes {
+    padding: 60px 20px;
+    background: linear-gradient(180deg, #FFFFFF 0%, #FFCFDA 100%);
+
+}
+
+.prizes__container {
+    margin-left: 15.3vw;
+    margin-top: 3vw;
+    max-width: 1300px;          /* немного шире, чтобы уместились 3 карточки */
+    display: flex;
+    gap: 30px;                   /* расстояние между карточками */
+    flex-wrap: nowrap;            /* запрещаем перенос на следующую строку */
+    justify-content: center;      /* центрируем все 3 карточки */
+}
+
+.prizes__card1 {
+    background: #FFF;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    flex: 1 1 300px;
+    box-shadow: 0px 0px 20px 0px #FDD8E4;
+
+}
+.prizes__card-li {
+    background: #FFF;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    flex: 1 1 300px;
+    box-shadow: 0px 0px 20px 0px #FDD8E4;
+
+
+}
+
+.prizes__card1 img {
+    max-width: 390px;
+    margin-bottom: 10px;
+}
+
+.prizes__card1 h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/*.prizes__card p {*/
+/*    font-size: 16px;*/
+/*    color: #555;*/
+/*}*/
+.prizes__card-li p {
+    position: relative;
+    padding-left: 16px; /* отступ под точку */
+    margin: 6px 0;      /* немного места между пунктами */
+}
+.prizes__card-li img {
+    max-width: 390px;
+    margin-bottom: 10px;
+}
+
+.prizes__card-li h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.prizes__card-li p {
+    text-align: left;
+    font-size: 16px;
+    color: #555;
+}
+
+
+.prizes__card1,
+.prizes__card-li {
+    width: 388px;               /* фиксированная ширина */
+    margin-right: 0.5vw;
+    height: 517px;
+    flex: 0 0 auto;             /* не растягивать и не сжимать */
+    background: #FFF;
+    border-radius: 30px;          /* скругление */
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0px 0px 20px 0px #FDD8E4;
+    display: flex;
+    flex-direction: column;       /* чтобы картинка, потом текст */
+    align-items: center;
+
+}
+
+/* Фото */
+.prizes__card1 img,
+.prizes__card-li img {
+    width: 390px;                 /* фиксированная ширина */
+    height: 300px;                /* фиксированная высота */
+    object-fit: cover;            /* чтобы картинка обрезалась */
+    border-radius: 25px;
+    margin-bottom: 10px;
+    margin-top: 0.6vw;
+}
+
+/* Заголовок */
+.prizes__card1 h3,
+.prizes__card-li h3 {
+    letter-spacing: 0px;  /* плотнее */
+    line-height: 36px;
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 32px;
+    font-stretch: normal;      /* уменьшает растяжение шрифта */
+    text-align: center;
+    margin-bottom: 10px;
+    margin-top: 0vw;
+    color: #DE0005;
+}
+h3.caps {
+    font-size: 36px;
+}
+
+/* Текст */
+/*.prizes__card p {*/
+/*    font-family: 'PT Sans', sans-serif;*/
+/*    font-weight: 700;*/
+/*    font-style: italic;*/
+/*    font-size: 24px;*/
+/*    line-height: 28px;*/
+/*    letter-spacing: 0;*/
+/*    text-align: center;*/
+/*    margin: 5px 0;*/
+/*}*/
+
+.prizes__card-li p {
+    width: 19vw;
+    position: relative;
+    padding-left: 16px;           /* отступ под точку */
+    text-align: left;
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 24px;
+    color: #2C2A25;
+    margin: 0.7vw 0vw -0.3vw -0.3vw;
+}
+
+.prizes__card-li p .dot {
+    position: relative;
+    padding-left: 16px; /* место под точку */
+    display: inline-block;
+}
+
+.prizes__card-li p .dot::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 6px;
+    height: 6px;
+    background-color: red;
+    border-radius: 50%;
+    transform: translateY(-50%);
+}
+.prizes__card-text {
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 24px;
+    line-height: 28px;
+    text-align: center;
+    color: #2C2A25;
+    letter-spacing: 0px;
+    width: 19vw;
+    margin: 0.8vw 0vw 0vw -0.2vw;
+
+}
+
+.prizes__card-price p {
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 40px;
+    line-height: 30px;
+    letter-spacing: 0;
+    text-align: center;
+    margin: 5px 0;
+    color: #2C2A25;
+}
+.prizes__card-price {
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 40px;
+    line-height: 30px;
+    letter-spacing: 0;
+    text-align: center;
+    margin: 0.6vw 0vw 0vw 0.1vw;
+    color: #2C2A25;
+}
+.autograph {
+    display: block;
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0;
+    text-indent: 15px;
+}
+
+.prizes__button-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    margin-bottom: 1vw;
+}
+
+.prizes__button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: none;
+    border-radius: 30px;
+    padding: 8px 40px;
+    background: #e42261;
+    color: #fff;
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 20px;
+    cursor: pointer;
+    text-decoration: none; /* убираем подчеркивание */
+    transition: background 0.3s ease;
+}
+
+.prizes__button:hover {
+    background: #c41b52;
+}
+
+.prizes__button-arrow {
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+}
+

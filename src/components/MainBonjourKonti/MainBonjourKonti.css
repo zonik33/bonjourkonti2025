@@ -1,0 +1,308 @@
+.main-bonjour {
+    padding-top: 4.2vw; /* отступ под хедер */
+    position: relative;
+    border-bottom-left-radius: 2vw;
+    border-bottom-right-radius: 2vw;
+    background: #fff;
+
+    overflow: hidden;
+    height: 43.4vw;
+}
+
+.main-bonjour__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.main-bonjour__text {
+    flex: 1 1 50%;
+    z-index: 1;
+}
+
+.main-bonjour__title {
+    font-family: 'PT-test', sans-serif;
+    font-weight: 400;
+    font-style: italic;
+    margin-top: 13.7vw;
+    margin-left: 7vw;
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.main-bonjour__steps {
+    width: 260px;
+    list-style: none;
+    padding: 0;
+    font-size: 18px;
+    color: #333;
+    margin: 1.8vw 0vw 0vw -1.2vw;
+}
+.main-bonjour__steps li {
+    font-family: 'PT-test', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    display: flex;
+    align-items: center; /* вертикальное выравнивание */
+    gap: 10px;           /* расстояние между цифрой и текстом */
+    margin-bottom: 8px;  /* отступы между пунктами */
+}
+.number {
+    margin: 0vw 0vw 0vw -4vw;
+    font-family: 'Desert', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 80px;
+    color: #E42261;
+    width: 30px;            /* фиксированная ширина под цифру */
+    text-align: center;     /* центрирование внутри блока */
+    flex-shrink: 0;         /* чтобы не сжималось */
+}
+.number1,.number2,.number3 {
+    position: absolute;
+    margin: 0vw 0vw 0vw -4vw;
+    font-family: 'Desert', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 80px;
+    color: #E42261;
+    width: 30px;            /* фиксированная ширина под цифру */
+    text-align: center;     /* центрирование внутри блока */
+    flex-shrink: 0;         /* чтобы не сжималось */
+}
+.number1 {
+    margin: -0.5vw 0vw 0vw -3.2vw;
+}
+.number2 {
+    margin: -1.1vw 0vw 0vw -3.2vw;
+}
+.number3 {
+    margin: -0.4vw 0vw 0vw -3.2vw;
+}
+.first-word {
+    display: block;
+    color: #E42261;
+    font-weight: bold;
+}
+
+.main-bonjour__steps li {
+    margin-bottom: 5px;
+}
+
+.main-bonjour__button {
+    position: absolute;
+    margin: -9.15vw 0 0 12.2vw;
+    background: #E42261;
+    border: none;
+    padding: 24px 64px;
+    border-radius: 60px;
+    cursor: pointer;
+    line-height: 40px;
+    font-family: 'PT-test', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 36px;
+    color: #fff;
+    display: flex
+;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.3s
+    ease;
+}
+
+
+.main-bonjour__button:hover {
+    background: #c9006c;
+}
+
+.main-bonjour__grand-prize {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+}
+
+.main-bonjour__grand-prize span {
+    color: #e5007e;
+}
+
+.main-bonjour__image {
+    flex: 1 1 40%;
+    text-align: center;
+}
+
+.main-bonjour__image img {
+    max-width: 100%;
+    height: auto;
+}
+.main-bonjour__hero {
+    position: absolute;
+    z-index: 0;
+    width: 1920px;
+    height: auto;
+    border-bottom-left-radius: 50px;  /* совпадает с секцией */
+    border-bottom-right-radius: 50px; /* совпадает с секцией */
+
+}
+.main-bonjour__hero-rectangle {
+    margin-top: 39.2vw;
+    position: absolute;
+    z-index: 2;
+    width: 1920px;
+    height: auto;
+    border-bottom-left-radius: 50px;  /* совпадает с секцией */
+    border-bottom-right-radius: 50px; /* совпадает с секцией */
+}
+.main-bonjour__hero-man {
+    margin: 3vw 0vw 0vw 51.1vw;
+    position: absolute;
+    z-index: 1;
+    width: 42.2vw;
+    height: auto;
+
+}
+.main-bonjour__hero-rec {
+    margin: 12.2vw 0vw 0vw 74.1vw;
+    position: absolute;
+    z-index: 1;
+    width: 12.3vw;
+    height: auto;
+}
+.main-bonjour__hero-el-rec {
+    margin: 6.2vw 0vw 0vw 69.1vw;
+    position: absolute;
+    z-index: 0;
+    width: 18.3vw;
+    height: auto;
+}
+.main-bonjour__box1 {
+    margin: 3.9vw 0vw 0vw 11.1vw;
+    position: absolute;
+    z-index: 0;
+    width: 5.5vw;
+    height: auto;
+}
+.main-bonjour__bokeh {
+    margin: -10.1vw 0vw 0vw 31.1vw;
+    position: absolute;
+    z-index: 0;
+    width: 104vw;
+    height: auto;
+}
+.main-bonjour__box2 {
+    margin: 28.3vw 0vw 0vw 40vw;
+    position: absolute;
+    z-index: 0;
+    width: 9.3vw;
+    height: auto;
+}
+.main-bonjour__hero-logo {
+    margin: 2.5vw 0vw 0vw 20.9vw;
+    position: absolute;
+    z-index: 1;
+    width: 26.8%;
+    height: auto;
+}
+.main-bonjour__hero-logo-eclipse {
+    margin: 2.5vw 0vw 0vw 17.9vw;
+    position: absolute;
+    z-index: 0;
+    width: 35.8%;
+    height: auto;
+}
+.main-bonjour__hero-mainprize {
+    margin: -11.2vw 0vw 0vw 12.76vw;
+    position: absolute;
+    z-index: 3;
+    width: 33vw;
+    height: auto;
+}
+.prizes__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.prizes__card {
+    background: #ffe5f0;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    flex: 1 1 300px;
+}
+
+.prizes__card img {
+    max-width: 120px;
+    margin-bottom: 10px;
+}
+
+.prizes__card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.prizes__card p {
+    font-size: 16px;
+    color: #555;
+}
+/* Обёртка для картинки */
+.main-bonjour__hero-wrapper {
+    width: 100%;
+    height: 50%; /* показываем только верхнюю половину */
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+
+.main-bonjour__hero {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* картинка обрезается, сохраняя пропорции */
+    display: block;
+}
+.main-bonjour__steps li {
+    display: flex;
+    align-items: flex-start; /* цифра остаётся сверху, текст выравнивается */
+    gap: 5px;               /* меньше отступ */
+    margin-bottom: 8px;
+}
+
+.number {
+    font-family: 'Desert', sans-serif;
+    font-size: 80px;
+    color: #E42261;
+    width: 30px;
+    text-align: center;
+    flex-shrink: 0;
+    line-height: 1; /* чтобы цифра занимала меньше вертикально */
+}
+
+.step-text {
+    /* один блок для всего текста справа */
+    font-family: 'PT-test', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 28px;
+    color: #333;
+    line-height: 1.1; /* или 1.1; чем меньше, тем плотнее */
+    margin-bottom: 0.6vw;
+
+}
+.step-text.second {
+    margin: 0vw 0vw 0vw 0.5vw;
+}
+.step-text.tr {
+    margin: 0.75vw 0vw 0vw 0.4vw;
+}
+
+.first-word {
+    color: #E42261;
+    font-weight: bold;
+}
