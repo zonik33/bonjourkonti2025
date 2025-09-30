@@ -7,6 +7,8 @@ const PromoBar = () => {
         <section className="promo-bar">
             <div className="promo-bar__container">
                 <img src='/img/man-2%201.png' alt="Участвуйте" className="promo-bar__man" />
+                <img src='/img/man-mob.png' alt="Участвуйте" className="promo-bar__man-mob" />
+                <img src='/img/gifts-mob.png' alt="Участвуйте" className="promo-bar__gifts-mob" />
                 <img src='/img/Ellipse%2010.png' alt="Участвуйте" className="promo-bar__ellipce" />
                 <img src='/img/img_17.png' alt="Участвуйте" className="promo-bar__star" />
                 <p className="promo-bar__text">

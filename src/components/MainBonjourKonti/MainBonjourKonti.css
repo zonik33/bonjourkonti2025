@@ -8,14 +8,43 @@
     overflow: hidden;
     height: 43.4vw;
 }
+.main-bonjour__hero-logo-ph {
+    width: 60vw; /* стартовый размер */
+    max-width: 300px;
+    display: none;
+
+}
+.main-bonjour__hero-logo-ph {
+    position: absolute;
+    width: 100vw;
+    max-width: 400px;
+    z-index: -1;
+    display: none;
+}
+.main-bonjour__hero-logo-ph {
+    margin: 7.9vw 0vw 0vw 17.4vw;
+    position: absolute;
+    z-index: 1;
+    width: 69.8%;
+    height: auto;
+    display: none;
+}
+.main-bonjour__hero-logo-eclipse-ph {
+    display: none;
+    margin: 7.5vw 0vw 0vw 4.9vw;
+    position: absolute;
+    z-index: 0;
+    width: 93.8%;
+    height: auto;
+}
 
 .main-bonjour__container {
-    max-width: 1200px;
+    max-width: 62.50vw;
     margin: 0 auto;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 40px;
+    gap: 2.08vw;
     flex-wrap: wrap;
 }
 
@@ -30,16 +59,16 @@
     font-style: italic;
     margin-top: 13.7vw;
     margin-left: 7vw;
-    font-size: 40px;
-    margin-bottom: 20px;
+    font-size: 2.08vw;
+    margin-bottom: 1.04vw;
     color: #000;
 }
 
 .main-bonjour__steps {
-    width: 260px;
+    width: 13.54vw;
     list-style: none;
     padding: 0;
-    font-size: 18px;
+    font-size: 0.94vw;
     color: #333;
     margin: 1.8vw 0vw 0vw -1.2vw;
 }
@@ -49,17 +78,28 @@
     font-style: italic;
     display: flex;
     align-items: center; /* вертикальное выравнивание */
-    gap: 10px;           /* расстояние между цифрой и текстом */
-    margin-bottom: 8px;  /* отступы между пунктами */
+    gap: 0.52vw;           /* расстояние между цифрой и текстом */
+    margin-bottom: 0.42vw;  /* отступы между пунктами */
+}
+.main-bonjour__logo-wrapper {
+    display: none;
+    position: fixed; /* фиксируем */
+    top: 30%;        /* по центру */
+    left: 50%;
+    transform: translateX(-50%);
+    align-items: center;
+    justify-content: center;
+    z-index: 100; /* поверх фона */
+    transition: transform 0.3s ease, top 0.3s ease, left 0.3s ease, width 0.3s ease;
 }
 .number {
     margin: 0vw 0vw 0vw -4vw;
     font-family: 'Desert', sans-serif;
     font-weight: 400;
     font-style: normal;
-    font-size: 80px;
+    font-size: 4.17vw;
     color: #E42261;
-    width: 30px;            /* фиксированная ширина под цифру */
+    width: 1.56vw;            /* фиксированная ширина под цифру */
     text-align: center;     /* центрирование внутри блока */
     flex-shrink: 0;         /* чтобы не сжималось */
 }
@@ -69,9 +109,9 @@
     font-family: 'Desert', sans-serif;
     font-weight: 400;
     font-style: normal;
-    font-size: 80px;
+    font-size: 4.17vw;
     color: #E42261;
-    width: 30px;            /* фиксированная ширина под цифру */
+    width: 1.56vw;            /* фиксированная ширина под цифру */
     text-align: center;     /* центрирование внутри блока */
     flex-shrink: 0;         /* чтобы не сжималось */
 }
@@ -91,7 +131,7 @@
 }
 
 .main-bonjour__steps li {
-    margin-bottom: 5px;
+    margin-bottom: 0.26vw;
 }
 
 .main-bonjour__button {
@@ -99,14 +139,14 @@
     margin: -9.15vw 0 0 12.2vw;
     background: #E42261;
     border: none;
-    padding: 24px 64px;
-    border-radius: 60px;
+    padding: 1.25vw 3.33vw;
+    border-radius: 3.13vw;
     cursor: pointer;
-    line-height: 40px;
+    line-height: 2.08vw;
     font-family: 'PT-test', sans-serif;
     font-weight: 700;
     font-style: italic;
-    font-size: 36px;
+    font-size: 1.88vw;
     color: #fff;
     display: flex
 ;
@@ -122,7 +162,7 @@
 }
 
 .main-bonjour__grand-prize {
-    font-size: 24px;
+    font-size: 1.25vw;
     font-weight: bold;
     color: #000;
 }
@@ -143,20 +183,20 @@
 .main-bonjour__hero {
     position: absolute;
     z-index: 0;
-    width: 1920px;
+    width: 100vw;
     height: auto;
-    border-bottom-left-radius: 50px;  /* совпадает с секцией */
-    border-bottom-right-radius: 50px; /* совпадает с секцией */
+    border-bottom-left-radius: 2.60vw;  /* совпадает с секцией */
+    border-bottom-right-radius: 2.60vw; /* совпадает с секцией */
 
 }
 .main-bonjour__hero-rectangle {
     margin-top: 39.2vw;
     position: absolute;
     z-index: 2;
-    width: 1920px;
+    width: 100vw;
     height: auto;
-    border-bottom-left-radius: 50px;  /* совпадает с секцией */
-    border-bottom-right-radius: 50px; /* совпадает с секцией */
+    border-bottom-left-radius: 2.60vw;  /* совпадает с секцией */
+    border-bottom-right-radius: 2.60vw; /* совпадает с секцией */
 }
 .main-bonjour__hero-man {
     margin: 3vw 0vw 0vw 51.1vw;
@@ -223,42 +263,42 @@
     height: auto;
 }
 .prizes__container {
-    max-width: 1200px;
+    max-width: 62.50vw;
     margin: 0 auto;
     display: flex;
-    gap: 30px;
+    gap: 1.56vw;
     flex-wrap: wrap;
     justify-content: center;
 }
 
 .prizes__card {
     background: #ffe5f0;
-    border-radius: 20px;
-    padding: 20px;
+    border-radius: 1.04vw;
+    padding: 1.04vw;
     text-align: center;
-    flex: 1 1 300px;
+    flex: 1 1 15.63vw;
 }
 
 .prizes__card img {
-    max-width: 120px;
-    margin-bottom: 10px;
+    max-width: 6.25vw;
+    margin-bottom: 0.52vw;
 }
 
 .prizes__card h3 {
-    font-size: 20px;
-    margin-bottom: 10px;
+    font-size: 1.04vw;
+    margin-bottom: 0.52vw;
 }
 
 .prizes__card p {
-    font-size: 16px;
+    font-size: 0.83vw;
     color: #555;
 }
 /* Обёртка для картинки */
 .main-bonjour__hero-wrapper {
     width: 100%;
     height: 50%; /* показываем только верхнюю половину */
-    border-bottom-left-radius: 50px;
-    border-bottom-right-radius: 50px;
+    border-bottom-left-radius: 2.60vw;
+    border-bottom-right-radius: 2.60vw;
 }
 
 .main-bonjour__hero {
@@ -270,15 +310,15 @@
 .main-bonjour__steps li {
     display: flex;
     align-items: flex-start; /* цифра остаётся сверху, текст выравнивается */
-    gap: 5px;               /* меньше отступ */
-    margin-bottom: 8px;
+    gap: 0.26vw;               /* меньше отступ */
+    margin-bottom: 0.42vw;
 }
 
 .number {
     font-family: 'Desert', sans-serif;
-    font-size: 80px;
+    font-size: 4.17vw;
     color: #E42261;
-    width: 30px;
+    width: 1.56vw;
     text-align: center;
     flex-shrink: 0;
     line-height: 1; /* чтобы цифра занимала меньше вертикально */
@@ -289,7 +329,7 @@
     font-family: 'PT-test', sans-serif;
     font-weight: 700;
     font-style: italic;
-    font-size: 28px;
+    font-size: 1.46vw;
     color: #333;
     line-height: 1.1; /* или 1.1; чем меньше, тем плотнее */
     margin-bottom: 0.6vw;
@@ -305,4 +345,408 @@
 .first-word {
     color: #E42261;
     font-weight: bold;
+}
+
+
+
+
+/* --- Мобильные стили --- */
+@media (max-width: 768px) {
+    .main-bonjour {
+        padding-top: 4.2vw; /* отступ под хедер */
+        position: relative;
+        border-bottom-left-radius: 2vw;
+        border-bottom-right-radius: 2vw;
+        background: #fff;
+
+        overflow: hidden;
+        height: 196.4vw;
+        margin-bottom: 25vw;
+    }
+
+    .main-bonjour__container {
+        max-width: 62.50vw;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2.08vw;
+        flex-wrap: wrap;
+        margin-top: 16.4vw;
+    }
+
+    .main-bonjour__text {
+        flex: 1 1 50%;
+        z-index: 1;
+    }
+
+    .main-bonjour__title {
+        /*font-family: 'PT-test', sans-serif;*/
+        /*font-weight: 400;*/
+        /*font-style: italic;*/
+        /*margin-top: 13.7vw;*/
+        /*margin-left: 7vw;*/
+        /*font-size: 2.08vw;*/
+        /*margin-bottom: 1.04vw;*/
+        /*color: #000;*/
+        display: none;
+    }
+
+    .main-bonjour__steps {
+        width: 42.54vw;
+        list-style: none;
+        padding: 0;
+        font-size: 0.94vw;
+        color: #333;
+        margin: 25vw 0vw 0vw 12.9vw;
+    }
+    .main-bonjour__steps li {
+        font-family: 'PT-test', sans-serif;
+        font-weight: 700;
+        font-style: italic;
+        display: flex;
+        align-items: center; /* вертикальное выравнивание */
+        gap: 0.52vw;           /* расстояние между цифрой и текстом */
+        margin-bottom: 0.42vw;  /* отступы между пунктами */
+    }
+    .number {
+        margin: 0vw 0vw 0vw -4vw;
+        font-family: 'Desert', sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 4.17vw;
+        color: #E42261;
+        width: 1.56vw;            /* фиксированная ширина под цифру */
+        text-align: center;     /* центрирование внутри блока */
+        flex-shrink: 0;         /* чтобы не сжималось */
+    }
+    .number1,.number2,.number3 {
+        position: absolute;
+        margin: 0vw 0vw 0vw -4vw;
+        font-family: 'Desert', sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 13.89vw;
+        color: #E42261;
+        width: 1.56vw;            /* фиксированная ширина под цифру */
+        text-align: center;     /* центрирование внутри блока */
+        flex-shrink: 0;         /* чтобы не сжималось */
+    }
+    .number1 {
+        margin: -1.8vw 0vw 0vw -11vw;
+    }
+    .number2 {
+        margin: -1.5vw 0vw 0vw -11vw;
+    }
+    .number3 {
+        margin: -0.3vw 0vw 0vw -11vw;
+    }
+    .first-word {
+        display: block;
+        color: #E42261;
+        font-weight: bold;
+    }
+
+    .main-bonjour__steps li {
+        margin-bottom: 0.26vw;
+    }
+
+    .main-bonjour__button {
+        position: absolute;
+        margin: 7.85vw 0 0 2.2vw;
+        background: #E42261;
+        border: none;
+        padding: 5.85vw 10.33vw;
+        border-radius: 8.13vw;
+        cursor: pointer;
+        line-height: 2.08vw;
+        font-family: 'PT-test', sans-serif;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 5.88vw;
+        color: #fff;
+        display: flex
+    ;
+        justify-content: center;
+        align-items: center;
+        transition: background 0.3s
+        ease;
+    }
+
+
+    .main-bonjour__button:hover {
+        background: #c9006c;
+    }
+
+    .main-bonjour__grand-prize {
+        font-size: 1.25vw;
+        font-weight: bold;
+        color: #000;
+    }
+
+    .main-bonjour__grand-prize span {
+        color: #e5007e;
+    }
+
+    .main-bonjour__image {
+        flex: 1 1 40%;
+        text-align: center;
+    }
+
+    .main-bonjour__image img {
+        max-width: 100%;
+        height: auto;
+    }
+    .main-bonjour__hero {
+        position: absolute;
+        z-index: 0;
+        width: 100vw;
+        height: auto;
+        border-bottom-left-radius: 2.60vw;  /* совпадает с секцией */
+        border-bottom-right-radius: 2.60vw; /* совпадает с секцией */
+
+    }
+    .main-bonjour__hero-rectangle {
+        margin-top: 187.2vw;
+        position: absolute;
+        z-index: 2;
+        width: 100vw;
+        height: auto;
+        border-bottom-left-radius: 2.60vw;  /* совпадает с секцией */
+        border-bottom-right-radius: 2.60vw; /* совпадает с секцией */
+    }
+    .main-bonjour__hero-man {
+        margin: 117vw 0vw 0vw 7.1vw;
+        position: absolute;
+        z-index: 1;
+        width: 88.2vw;
+        height: auto;
+
+    }
+    .main-bonjour__hero-rec {
+        margin: 133.2vw 0vw 0vw 57.1vw;
+        position: absolute;
+        z-index: 1;
+        width: 23.3vw;
+        height: auto;
+    }
+    .main-bonjour__hero-el-rec {
+        margin: 125vw 0vw 0vw 48.1vw;
+        position: absolute;
+        z-index: 0;
+        width: 32.3vw;
+        height: auto;
+    }
+    .main-bonjour__box1 {
+        margin: 99.3vw 0vw 0vw 81.3vw;
+        position: absolute;
+        z-index: 0;
+        width: 13.5vw;
+        height: auto;
+    }
+    .main-bonjour__bokeh {
+        margin: -10.1vw 0vw 0vw 31.1vw;
+        position: absolute;
+        z-index: -1;
+        width: 104vw;
+        height: auto;
+    }
+    .main-bonjour__box2 {
+        margin: 87.3vw 0vw 0vw 6.5vw;
+        position: absolute;
+        z-index: 0;
+        width: 10.3vw;
+        height: auto;
+        transform: rotate(8deg);
+    }
+    .main-bonjour__hero-logo {
+        margin: 7.9vw 0vw 0vw 17.4vw;
+        position: absolute;
+        z-index: 1;
+        width: 69.8%;
+        height: auto;
+    }
+    .main-bonjour__hero-logo-eclipse {
+        margin: 7.5vw 0vw 0vw 4.9vw;
+        position: absolute;
+        z-index: 0;
+        width: 93.8%;
+        height: auto;
+    }
+    .main-bonjour__hero-mainprize {
+        margin: -43.2vw 0vw 0vw 7.76vw;
+        position: absolute;
+        z-index: 3;
+        width: 88vw;
+        height: auto;
+    }
+    .prizes__container {
+        max-width: 62.50vw;
+        margin: 0 auto;
+        display: flex;
+        gap: 1.56vw;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .prizes__card {
+        background: #ffe5f0;
+        border-radius: 1.04vw;
+        padding: 1.04vw;
+        text-align: center;
+        flex: 1 1 15.63vw;
+    }
+
+    .prizes__card img {
+        max-width: 6.25vw;
+        margin-bottom: 0.52vw;
+    }
+
+    .prizes__card h3 {
+        font-size: 1.04vw;
+        margin-bottom: 0.52vw;
+    }
+
+    .prizes__card p {
+        font-size: 0.83vw;
+        color: #555;
+    }
+    /* Обёртка для картинки */
+    .main-bonjour__hero-wrapper {
+        width: 100%;
+        height: 50%; /* показываем только верхнюю половину */
+        border-bottom-left-radius: 2.60vw;
+        border-bottom-right-radius: 2.60vw;
+    }
+
+    .main-bonjour__hero {
+        width: 360px;
+        height: 707px;
+        margin-top: -5vw;
+    }
+    .main-bonjour__steps li {
+        display: flex;
+        align-items: flex-start; /* цифра остаётся сверху, текст выравнивается */
+        gap: 0.26vw;               /* меньше отступ */
+        margin-bottom: 0.42vw;
+    }
+
+    .number {
+        font-family: 'Desert', sans-serif;
+        font-size: 4.17vw;
+        color: #E42261;
+        width: 1.56vw;
+        text-align: center;
+        flex-shrink: 0;
+        line-height: 1; /* чтобы цифра занимала меньше вертикально */
+    }
+
+    .step-text {
+        /* один блок для всего текста справа */
+        font-family: 'PT-test', sans-serif;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 4.72vw;
+        color: #333;
+        line-height: 1.1; /* или 1.1; чем меньше, тем плотнее */
+        margin-bottom: 0.6vw;
+
+    }
+    .step-text.second {
+        margin: 3vw 0vw 0vw 1.5vw;
+    }
+    .step-text.tr {
+        margin: 3.75vw 0vw 0vw 1.3vw;
+    }
+
+    .first-word {
+        color: #E42261;
+        font-weight: bold;
+    }
+    .main-bonjour__logo-wrapper {
+        position: fixed; /* фиксируем */
+        top: 30%;        /* по центру */
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 100; /* поверх фона */
+        transition: transform 0.3s ease, top 0.3s ease, left 0.3s ease, width 0.3s ease;
+    }
+
+    .main-bonjour__hero-logo.test {
+        width: 69vw;
+        max-width: 300px;
+        margin: -27vw 0vw 0vw 5vw;
+    }
+    .main-bonjour__hero-logo {
+        width: 0vw;
+    }
+    .main-bonjour__hero-logo-ph {
+        display: flex;
+        width: 60vw; /* стартовый размер */
+        max-width: 300px;
+
+    }
+    .main-bonjour__hero-logo-ph {
+        display: flex;
+        position: absolute;
+        width: 100vw;
+        max-width: 400px;
+        z-index: -1;
+    }
+    .main-bonjour__hero-logo-ph {
+        display: flex;
+        margin: 7.9vw 0vw 0vw 17.4vw;
+        position: absolute;
+        z-index: 1;
+        width: 69.8%;
+        height: auto;
+    }
+    .main-bonjour__hero-logo-eclipse-ph {
+        display: flex;
+        margin: 7.5vw 0vw 0vw 4.9vw;
+        position: absolute;
+        z-index: 0;
+        width: 93.8%;
+        height: auto;
+    }
+
+    .main-bonjour__hero-logo-eclipse {
+        position: absolute;
+        width: 100vw;
+        max-width: 400px;
+        z-index: -1;
+    }
+    .main-bonjour__hero-logo-eclipse.test {
+        position: absolute;
+        width: 100vw;
+        max-width: 400px;
+        z-index: -1;
+        margin: -21vw 0vw 0vw 0vw;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 }

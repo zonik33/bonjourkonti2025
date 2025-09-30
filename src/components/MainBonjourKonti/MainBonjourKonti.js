@@ -1,7 +1,22 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import "./MainBonjourKonti.css";
 
 const MainBonjourKonti = () => {
+    const [scrolled, setScrolled] = useState(0);
+
+    useEffect(() => {
+        const handleScroll = () => {
+            if (window.scrollY === 0) {
+                setScrolled(0); // строго в центре
+            } else {
+                setScrolled(1); // сразу в угол
+            }
+        };
+
+        window.addEventListener("scroll", handleScroll);
+        return () => window.removeEventListener("scroll", handleScroll);
+    }, []);
+
     return (
         <>
         <section className="main-bonjour">
@@ -23,6 +38,22 @@ const MainBonjourKonti = () => {
             <img src="/img/img_13.png" alt="Продукция Bonjour Konti" className="main-bonjour__box2" />
             <img src="/img/bonjour-logo.png" alt="Продукция Bonjour Konti" className="main-bonjour__hero-logo" />
             <img src="/img/Ellipse.png" alt="Продукция Bonjour Konti" className="main-bonjour__hero-logo-eclipse" />
+            <div
+                className="main-bonjour__logo-wrapper"
+                style={{
+                    top: scrolled === 1 ? "13vw" : "30%",       // центр → угол
+                    left: scrolled === 1 ? "22vw" : "50%",
+                    transform:
+                        scrolled === 1
+                            ? "scale(0.4)"                         // уменьшенный в углу
+                            : "translateX(-50%) scale(1)",         // ровно по центру
+                    transition: "all 0.3s ease",               // плавное переключение
+                }}
+            >
+                <img src="/img/bonjour-logo.png" alt="Продукция Bonjour Konti" className="main-bonjour__hero-logo test" />
+                <img src="/img/Ellipse.png" alt="Продукция Bonjour Konti" className="main-bonjour__hero-logo-eclipse test" />
+            </div>
+
 
             <div className="main-bonjour__container">
                 <div className="main-bonjour__text">

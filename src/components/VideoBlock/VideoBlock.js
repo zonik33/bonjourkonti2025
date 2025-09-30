@@ -22,7 +22,7 @@ const VideoBlock = () => {
     return (
         <div className="video-block">
             <div className="buy-block__line-wrapper">
-                <img src="/img/img_21.png" alt="line" className="buy-line" />
+                <img src="/img/img_19.png" alt="line" className="buy-line" />
             </div>
             <div className="video-frame">
                 {!playing && (

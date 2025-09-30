@@ -1,7 +1,7 @@
 .promo-bar {
     z-index: 1;
-    height: 262px;
-    padding: 20px;
+    height: 13.65vw;
+    padding: 1.04vw;
     color: #fff;
     margin-bottom: 3.8vw;
 
@@ -16,23 +16,23 @@
 
 
 .promo-bar__container {
-    max-width: 1200px;
+    max-width: 62.50vw;
     margin: 0 auto;
     display: flex;
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 1.04vw;
 
 }
 
 .promo-bar__image {
-    height: 80px;
+    height: 4.17vw;
 }
 
 .promo-bar__text {
     flex: 1 1;
-    font-size: 18px;
+    font-size: 0.94vw;
     text-align: center;
     margin: 1.35vw 0vw 0vw 5.6vw;
 }
@@ -42,23 +42,23 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 340px;
-    height: 88px;
-    padding: 24px 64px;
-    border-radius: 60px;
+    width: 17.71vw;
+    height: 4.58vw;
+    padding: 1.25vw 3.33vw;
+    border-radius: 3.13vw;
     background-color: #E42261;
     color: #ffffff;
     font-family: 'PT Sans', sans-serif;
     font-weight: 700;
     font-style: italic;
-    font-size: 36px;
-    line-height: 40px;
+    font-size: 1.88vw;
+    line-height: 2.08vw;
     letter-spacing: 0;
     cursor: pointer;
-    gap: 10px;
+    gap: 0.52vw;
 
     /* Более заметная верхняя градиентная рамка */
-    box-shadow: inset 0 8px 8px -4px rgba(255, 255, 255, 1);
+    box-shadow: inset 0 0.42vw 0.42vw -0.21vw rgba(255, 255, 255, 1);
     border: none;
     transition: all 0.3s ease;
     z-index: 10;
@@ -66,12 +66,12 @@
 
 .promo-bar__button:hover {
     opacity: 0.8;
-    transform: translateY(-2px);
+    transform: translateY(-0.10vw);
 }
 .promo-bar__images {
     position: relative; /* родитель для абсолютного позиционирования */
-    width: 100px;       /* можно подогнать под нужный размер */
-    height: 80px;
+    width: 5.21vw;       /* можно подогнать под нужный размер */
+    height: 4.17vw;
 }
 
 .promo-bar__man,
@@ -79,9 +79,13 @@
     position: absolute;
     top: 0;
     left: 0;
-    width: 80px;       /* можно регулировать размер */
-    height: 80px;
+    width: 4.17vw;       /* можно регулировать размер */
+    height: 4.17vw;
     object-fit: cover;
+}
+.promo-bar__man-mob,
+.promo-bar__gifts-mob {
+    display: none;
 }
 
 .promo-bar__ellipce {
@@ -120,8 +124,8 @@
     font-family: 'PT Sans', sans-serif;
     font-weight: 700;
     font-style: italic;
-    font-size: 30px;
-    line-height: 32px;
+    font-size: 1.67vw;
+    line-height: 1.67vw;
     letter-spacing: 0;
 }
 
@@ -130,19 +134,19 @@
 ;
     align-items: center;
     justify-content: center;
-    width: 420px;
-    height: 40px;
-    padding: 0px 0px 0px 0px;
-    border-radius: 30px;
+    width: 21.88vw;
+    height: 2.08vw;
+    padding: 1px 7px 0px 8px;
+    border-radius: 1.67vw;
     background: #ffffff;
     color: #E82162;
     text-decoration: none;
-    gap: 8px;
+    gap: 0.42vw;
     font-family: 'PT Sans', sans-serif;
     font-weight: 700;
     font-style: italic;
-    font-size: 30px;
-    line-height: 32px;
+    font-size: 1.67vw;
+    line-height: 1.67vw;
     letter-spacing: 0;
     margin: 0.6vw 0vw 0vw -2.2vw;
 }
@@ -150,8 +154,8 @@
     font-family: 'PT Sans', sans-serif;
     font-weight: 700;
     font-style: italic;
-    font-size: 30px;
-    line-height: 32px;
+    font-size: 1.67vw;
+    line-height: 1.67vw;
     letter-spacing: 0;
 }
 
@@ -160,8 +164,8 @@
 }
 
 .promo-bar__tg-icon {
-    width: 24px; /* подгоняешь под нужный размер */
-    height: 24px;
+    width: 1.25vw; /* подгоняешь под нужный размер */
+    height: 1.25vw;
 }
 
 .promo-bar__subtitle {
@@ -170,9 +174,9 @@
     font-family: 'PT Sans', sans-serif;
     font-weight: 700;
     font-style: italic;
-    font-size: 30px;
+    font-size: 1.67vw;
     letter-spacing: 0;
-    line-height: 32px;
+    line-height: 1.67vw;
     display: block;
     margin: 0.4vw 0vw 0vw 9.1vw;
 }
@@ -182,10 +186,152 @@
     font-family: 'PT Sans', sans-serif;
     font-weight: 400;
     font-style: italic;
-    font-size: 24px;
+    font-size: 1.25vw;
     line-height: 100%;
     letter-spacing: 0;
     display: block;
 }
 
+@media (max-width: 768px) {
+    .promo-bar {
+        z-index: 1;
+        height: 67vw;
+        padding: 1.04vw;
+        color: #fff;
+        margin-bottom: 3.8vw;
+        background: linear-gradient(rgb(255 52 119 / 113%), rgb(235 27 95 / 58%)), url(http://localhost:3000/static/media/bg-bar.bff8438….png);
+        background-size: cover;
+        background-position: center;
+        background-position: 66% 51%;
+        background-repeat: no-repeat;
+    }
+    .promo-bar__man-mob,
+    .promo-bar__gifts-mob {
+        display: flex;
+        position: absolute;
+        object-fit: cover;
+    }
+    .promo-bar__man-mob {
+        width: 67.17vw;
+        height: auto;
+        margin: 65vw 0vw 0vw -16.6vw;
+    }
+    .promo-bar__gifts-mob {
+        width: 56.17vw;
+        height: auto;
+        margin: 92vw 0vw 0vw 25vw;
+        right: 0;
+    }
+    .promo-bar__man {
+        display: none;
+    }
+    .promo-bar__ellipce {
+        display: none;
+    }
+    .promo-bar__star {
+        position: absolute;
+        width: 18%;
+        height: auto;
+        margin: 19.7vw 0vw 0vw 7.4vw;
+        z-index: 1;
+        animation: starBlink 7s infinite
+        ease-in-out;
+    }
+    .promo-bar__gifts {
+        display: none;
+    }
+    .promo-bar__text {
+        flex: 1 1;
+        font-size: 0.94vw;
+        text-align: center;
+        margin: 1.35vw 0vw 0vw 5.6vw;
+    }
+    .promo-bar__title {
+        font-family: 'PT Sans', sans-serif;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 4.44vw;
+        line-height: 3.61vw;
+        letter-spacing: 0;
+    }
+    .promo-bar__tg-link {
+        display: inline-flex
+    ;
+        align-items: center;
+        justify-content: center;
+        width: 38.88vw;
+        height: 3.08vw;
+        padding: 1px 7px 0px 8px;
+        border-radius: 3.33vw;
+        background: #ffffff;
+        color: #E82162;
+        text-decoration: none;
+        gap: 0.42vw;
+        font-family: 'PT Sans', sans-serif;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 3.33vw;
+        line-height: 3.61vw;
+        letter-spacing: 0;
+        margin: 0.6vw 0vw 0vw -2.2vw;
+    }
+    .promo-bar__subtitle {
+        text-align: left;
+        width: 43vw;
+        font-family: 'PT Sans', sans-serif;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 4.44vw;
+        letter-spacing: 0;
+        line-height: 3.61vw;
+        display: block;
+        margin: 0.4vw 0vw 0vw 9.1vw;
+    }
+    .promo-bar__dates {
+        width: 27vw;
+        margin: 0.6vw 0vw 0vw -0.3vw;
+        font-family: 'PT Sans', sans-serif;
+        font-weight: 400;
+        font-style: italic;
+        font-size: 2.78vw;
+        line-height: 100%;
+        letter-spacing: 0;
+        display: block;
+    }
+    .promo-bar__button {
+        margin: 1vw -4.2vw 0vw 0vw;
+        display: inline-flex
+    ;
+        align-items: center;
+        justify-content: center;
+        width: 17.71vw;
+        height: 4.58vw;
+        padding: 1.25vw 3.33vw;
+        border-radius: 3.13vw;
+        background-color: #E42261;
+        color: #ffffff;
+        font-family: 'PT Sans', sans-serif;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 1.88vw;
+        line-height: 2.08vw;
+        letter-spacing: 0;
+        cursor: pointer;
+        gap: 0.52vw;
+        box-shadow: inset 0 0.42vw 0.42vw -0.21vw rgba(255, 255, 255, 1);
+        border: none;
+        transition: all 0.3s
+        ease;
+        z-index: 10;
+    }
 
+
+
+
+
+
+
+
+
+
+}

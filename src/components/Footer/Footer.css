@@ -2,11 +2,11 @@
     position: relative;
     width: 100%;
     color: #fff;
-    font-size: 14px;
+    font-size: 0.73vw;
     position: relative;  /* базовый блок для абсолютного позиционирования */
     overflow: visible;   /* чтобы картинка могла выходить за пределы футера */
     height: auto; /* или height: 300px; */
-    min-height: 600px; /* если нужен минимум */
+    min-height: 31.25vw; /* если нужен минимум */
 
 
 }
@@ -21,8 +21,8 @@
 }
 .footer__logo-hearth {
     position: absolute;
-    width: 821px;
-    height: 291px;
+    width: 42.76vw;
+    height: 15.16vw;
     z-index: 999;     /* всегда поверх остальных элементов */
     margin: -10vw 0vw 0vw 0vw;
 
@@ -36,11 +36,11 @@
     left: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover; /* растягиваем на весь блок, сохраняя пропорции */
+    object-fit: cover;
 }
 .footer__bg-lower {
     position: absolute;
-    top: -2px; /* смещаем вверх на 50px, можно подбирать */
+    top: -0.10vw;
     left: 0;
     width: 100%;
     height: 100%;
@@ -53,19 +53,19 @@
 .footer__container {
     position: relative; /* поверх фоновых картинок */
     z-index: 1;
-    max-width: 1200px;
+    max-width: 62.50vw;
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
     flex-wrap: wrap;
-    padding: 40px 20px;
-    gap: 20px;
+    padding: 2.08vw 1.04vw;
+    gap: 1.04vw;
 }
 
 /* Колонки */
 .footer__col {
-    flex: 1 1 300px;
+    flex: 1 1 15.63vw;
     color: #2E2925;
     margin: 5vw 0vw 0vw -3vw;
 }
@@ -98,13 +98,13 @@
 }
 
 .footer__links li {
-    margin-bottom: 5px;
+    margin-bottom: 0.26vw;
 }
 
 .footer__links a {
     color: #e5007e;
     text-decoration: underline;
-    font-size: 13px;
+    font-size: 0.68vw;
 }
 
 .footer__links a:hover {
@@ -116,8 +116,8 @@
     font-family: 'PT Sans', sans-serif;
     font-weight: 700;
     font-style: italic;
-    font-size: 18px;
-    line-height: 17px;
+    font-size: 0.94vw;
+    line-height: 0.89vw;
     /* leading-trim / letter-spacing из Figma не нужны,
        по умолчанию браузер делает normal */
     letter-spacing: 0; /* если хочешь явно */
@@ -132,8 +132,8 @@
     font-family: 'PT Sans', sans-serif;
     font-weight: 400;           /* Regular */
     font-style: normal;         /* Regular = normal */
-    font-size: 14px;
-    line-height: 17px;
+    font-size: 0.73vw;
+    line-height: 0.89vw;
     letter-spacing: 0;          /* можно не писать, по умолчанию 0 */
     vertical-align: middle;     /* если нужен эффект выравнивания по линии */
     display: inline-block;      /* чтобы vertical-align работал */
@@ -144,8 +144,8 @@
     font-family: 'PT Sans', sans-serif;
     font-weight: 700;
     font-style: italic;
-    font-size: 18px;       /* из предыдущего */
-    line-height: 17px;
+    font-size: 0.94vw;       /* из предыдущего */
+    line-height: 0.89vw;
     letter-spacing: 0;
     margin: 0;
 }
@@ -155,8 +155,8 @@
     font-family: 'PT Sans', sans-serif;
     font-weight: 700;
     font-style: italic;
-    font-size: 21px;       /* как в фигме */
-    line-height: 40px;
+    font-size: 1.09vw;       /* как в фигме */
+    line-height: 2.08vw;
     letter-spacing: 0;
     text-align: center;
     vertical-align: middle;
@@ -174,7 +174,7 @@
     display: flex;
     align-items: center;    /* вертикально выровнять по центру */
     justify-content: flex-end; /* чтобы всё шло к правому краю */
-    gap: 10px; /* расстояние между текстом и иконкой */
+    gap: 0.52vw; /* расстояние между текстом и иконкой */
 }
 
 /* Подпись */
@@ -182,8 +182,8 @@
     font-family: 'PT Sans', sans-serif;
     font-weight: 700;
     font-style: italic;
-    font-size: 21px;
-    line-height: 17px;
+    font-size: 1.09vw;
+    line-height: 0.89vw;
     letter-spacing: 0;
     vertical-align: middle;
     color: #2E2925; /* или нужный */
@@ -191,8 +191,8 @@
 
 /* Иконка */
 .footer__social-icon {
-    width: 69px;
-    height: 69px;
+    width: 3.59vw;
+    height: 3.59vw;
     display: block;
 }
 
@@ -201,22 +201,22 @@
     font-family: 'PT Sans', sans-serif;
     font-weight: 400;
     font-style: normal; /* Regular = normal */
-    font-size: 14px;
-    line-height: 17px;
+    font-size: 0.73vw;
+    line-height: 0.89vw;
     letter-spacing: 0;
     text-align: right;        /* как в макете */
     vertical-align: middle;
-    width: 513px;             /* если реально фикс ширина нужна */
+    width: 26.72vw;             /* если реально фикс ширина нужна */
     max-width: 100%;          /* чтобы не ломалось на мобилках */
-    margin: 20px 0;           /* отступы */
+    margin: 1.04vw 0;           /* отступы */
     color: #2E2925;           /* или нужный */
 }
 .footer__links li a {
     font-family: 'PT Sans', sans-serif;
     font-weight: 700;
     font-style: italic;
-    font-size: 21px;
-    line-height: 24px;
+    font-size: 1.09vw;
+    line-height: 1.25vw;
     letter-spacing: 0;
     text-align: right;
     vertical-align: middle;
@@ -228,7 +228,7 @@
     text-decoration-skip-ink: auto;
 
     display: block;         /* чтобы ширина работала */
-    width: 511px;           /* как в макете */
+    width: 26.61vw;           /* как в макете */
     color: #e5007e;         /* или нужный */
 }
 /* первая ссылка */
@@ -237,8 +237,8 @@
     font-family: 'PT Sans', sans-serif;
     font-weight: 700;
     font-style: italic;
-    font-size: 21px;
-    line-height: 24px;
+    font-size: 1.09vw;
+    line-height: 1.25vw;
     text-align: right;
     vertical-align: middle;
 
@@ -249,7 +249,7 @@
     text-decoration-skip-ink: auto;
 
     display: block;
-    width: 511px;
+    width: 26.61vw;
     color: #e5007e; /* или нужный */
 }
 
@@ -258,8 +258,8 @@
     font-family: 'PT Sans', sans-serif;
     font-weight: 400;
     font-style: italic;
-    font-size: 14px;
-    line-height: 17px;
+    font-size: 0.73vw;
+    line-height: 0.89vw;
     text-align: right;
     vertical-align: middle;
 
@@ -270,7 +270,7 @@
     text-decoration-skip-ink: auto;
 
     display: block;
-    width: 511px;
+    width: 26.61vw;
     color: #2E2925;
 }
 
@@ -278,8 +278,8 @@
     font-family: 'PT Sans', sans-serif;
     font-weight: 700;
     font-style: italic;
-    font-size: 21px;
-    line-height: 40px;
+    font-size: 1.09vw;
+    line-height: 2.08vw;
     letter-spacing: 0;
     text-align: center;
     vertical-align: middle;
@@ -294,8 +294,8 @@
     display: inline-block; /* чтобы text-align и line-height корректно работали */
 }
 .footer__logo {
-    width: 209px;
-    height: 172px;
+    width: 10.89vw;
+    height: 8.96vw;
     object-fit: contain; /* чтобы изображение не растягивалось и сохраняло пропорции */
     display: block;      /* важно для центрирования через margin auto */
     margin: 0 auto;      /* центрируем по горизонтали */
